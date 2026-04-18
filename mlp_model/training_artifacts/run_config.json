@@ -1,0 +1,18 @@
+{
+  "input_size": 64,
+  "labels": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "loss_function": "crossentropy",
+  "dropout": 0.3,
+  "device": "cpu"
+}

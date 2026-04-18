@@ -1,0 +1,24 @@
+{
+  "input_size": 64,
+  "labels": [
+    "AnnualCrop",
+    "Forest",
+    "HerbaceousVegetation",
+    "Highway",
+    "Industrial",
+    "Pasture",
+    "PermanentCrop",
+    "Residential",
+    "River",
+    "SeaLake"
+  ],
+  "loss_function": "crossentropy",
+  "dropout": 0.3,
+  "device": "cpu",
+  "use_kan_head": true,
+  "kan_grid": 5,
+  "kan_k": 3,
+  "kan_seed": 42,
+  "kan_hidden_dims": [],
+  "kan_ckpt_path": "./kan_model\\training_artifacts\\kan_head_ckpts"
+}

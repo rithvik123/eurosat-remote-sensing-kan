@@ -1,0 +1,114 @@
+[
+  {
+    "metric": "accuracy",
+    "mlp": 0.7988888888888889,
+    "kan": 0.8075925925925926,
+    "kan_minus_mlp": 0.008703703703703769,
+    "better": "KAN"
+  },
+  {
+    "metric": "balanced_accuracy",
+    "mlp": 0.7887,
+    "kan": 0.8006833333333333,
+    "kan_minus_mlp": 0.011983333333333346,
+    "better": "KAN"
+  },
+  {
+    "metric": "f1_macro",
+    "mlp": 0.7914193391182629,
+    "kan": 0.7991471171103905,
+    "kan_minus_mlp": 0.007727777992127649,
+    "better": "KAN"
+  },
+  {
+    "metric": "f1_weighted",
+    "mlp": 0.7974157963449916,
+    "kan": 0.8056272357708657,
+    "kan_minus_mlp": 0.0082114394258741,
+    "better": "KAN"
+  },
+  {
+    "metric": "precision_macro",
+    "mlp": 0.80445000232474,
+    "kan": 0.8080685507900818,
+    "kan_minus_mlp": 0.00361854846534182,
+    "better": "KAN"
+  },
+  {
+    "metric": "recall_macro",
+    "mlp": 0.7887,
+    "kan": 0.8006833333333333,
+    "kan_minus_mlp": 0.011983333333333346,
+    "better": "KAN"
+  },
+  {
+    "metric": "mcc",
+    "mlp": 0.7773642532254841,
+    "kan": 0.786897822567561,
+    "kan_minus_mlp": 0.009533569342076942,
+    "better": "KAN"
+  },
+  {
+    "metric": "roc_auc_ovr_macro",
+    "mlp": 0.9794610828231294,
+    "kan": 0.9796204233843536,
+    "kan_minus_mlp": 0.00015934056122424156,
+    "better": "KAN"
+  },
+  {
+    "metric": "cross_entropy_loss",
+    "mlp": 0.5668363498758386,
+    "kan": 0.5619296973060679,
+    "kan_minus_mlp": -0.004906652569770742,
+    "better": "KAN"
+  },
+  {
+    "metric": "top_3_accuracy",
+    "mlp": 0.9687037037037037,
+    "kan": 0.9653703703703703,
+    "kan_minus_mlp": -0.0033333333333334103,
+    "better": "MLP"
+  },
+  {
+    "metric": "total_parameters",
+    "mlp": 3692906,
+    "kan": 3713672,
+    "kan_minus_mlp": 20766,
+    "better": "KAN"
+  },
+  {
+    "metric": "trainable_parameters",
+    "mlp": 3692906,
+    "kan": 3709536,
+    "kan_minus_mlp": 16630,
+    "better": "KAN"
+  },
+  {
+    "metric": "checkpoint_size_mb",
+    "mlp": 14.091719627380371,
+    "kan": 14.174287796020508,
+    "kan_minus_mlp": 0.08256816864013672,
+    "better": "MLP"
+  },
+  {
+    "metric": "mean_batch_latency_ms",
+    "mlp": 122.45649999999988,
+    "kan": 97.56889999999969,
+    "kan_minus_mlp": -24.88760000000019,
+    "better": "KAN"
+  },
+  {
+    "metric": "mean_image_latency_ms",
+    "mlp": 0.505281674757281,
+    "kan": 0.40259012135922195,
+    "kan_minus_mlp": -0.10269155339805908,
+    "better": "KAN"
+  },
+  {
+    "metric": "throughput_images_per_sec",
+    "mlp": 1979.0941369096033,
+    "kan": 2483.915890990586,
+    "kan_minus_mlp": 504.8217540809826,
+    "better": "KAN"
+  }
+]

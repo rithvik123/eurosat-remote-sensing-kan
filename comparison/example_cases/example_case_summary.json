@@ -1,0 +1,5 @@
+{
+  "num_kan_correct_mlp_wrong_total": 229,
+  "num_mlp_correct_kan_wrong_total": 182,
+  "saved_top_examples_per_group": 30
+}

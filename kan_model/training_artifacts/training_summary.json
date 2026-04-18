@@ -1,0 +1,21 @@
+{
+  "best_acc": 0.8120857007575758,
+  "best_epoch": 20,
+  "epochs_completed": 20,
+  "optimizer": "adam",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "dropout": 0.3,
+  "label_smoothing": 0.0,
+  "ema_enabled": true,
+  "ema_decay": 0.999,
+  "kan_grid": 5,
+  "kan_k": 3,
+  "kan_hidden_dims": [],
+  "device": "cpu",
+  "folders": {
+    "training_artifacts": "./kan_model\\training_artifacts",
+    "best_model": "./kan_model\\best_model",
+    "evaluation": "./kan_model\\evaluation"
+  }
+}

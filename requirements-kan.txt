@@ -1,0 +1,16 @@
+Pillow
+colorama>=0.4.4
+imageio
+numpy>=1.24,<2.0
+pandas>=2.0
+matplotlib>=3.6
+scikit-image>=0.19
+scikit-learn>=1.1
+tensorboard>=2.8
+torch==2.2.2
+torchvision==0.17.2
+torchsummary
+tqdm>=4.66
+pykan
+sympy>=1.11
+setuptools>=65.5
